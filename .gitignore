@@ -8,3 +8,14 @@ reports/
 *.db
 *.db-wal
 *.db-shm
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.idea/
+.vscode/
