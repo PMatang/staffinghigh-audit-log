@@ -1,0 +1,18 @@
+{
+  "entries": 40000,
+  "python": "3.13.18",
+  "machine": "x86_64",
+  "cpus": 2,
+  "cpu_diff_seal_per_sec": 6960,
+  "sqlite_single_tx_per_sec_1_thread": 4278,
+  "sqlite_single_tx_per_sec_8_threads": 2572,
+  "sqlite_batch500_per_sec": 6417,
+  "avg_payload_bytes": 718,
+  "db_bytes_per_entry": 1050,
+  "checkpoint_streams": 2000,
+  "checkpoint_ms": 40.7,
+  "verify_entries_per_sec_1_core": 26627,
+  "verify_since_5000_new_entries_s": 0.267,
+  "verify_since_entries_rechecked": 5000,
+  "archive_compression_ratio": 6.0
+}
