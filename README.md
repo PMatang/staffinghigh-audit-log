@@ -6,10 +6,7 @@
 
 * **Field-level diffs.** Handles nested objects, lists matched by position or by identity (`assignments[assignment_id=A-2].pay_rate`), type-strict comparison, ignore rules and PII redaction.
 * **Hash-chain verification.** Each record has its own HMAC-SHA256 chain. A Merkle-rooted checkpoint chain sits over all the record chains and catches deleted tails and deleted records.
-* **Ready for production load.** Optimistic concurrency, atomic batch writes, incremental and sharded verification. Designed and measured for 10× the expected load (see [`docs/CAPACITY.md`](docs/CAPACITY.md)).
-* **Standard library only** (Python ≥ 3.10). `pytest` is needed only for the tests.
 
-📐 Design note: [`docs/DESIGN.md`](docs/DESIGN.md) · 📊 Capacity estimate: [`docs/CAPACITY.md`](docs/CAPACITY.md) · ✅ Test report: [`docs/test-report.png`](docs/test-report.png)
 
 ---
 
